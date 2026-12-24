@@ -16,7 +16,7 @@ defaults:
     shell: bash
 jobs:
   release:
-    runs-on: tech-bytes-playground-runner
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
