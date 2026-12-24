@@ -10,7 +10,7 @@ defaults:
 jobs:
   theme:
     name: Theme validation
-    runs-on: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository && 'ubuntu-latest' || 'tech-bytes-playground-runner' }}
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

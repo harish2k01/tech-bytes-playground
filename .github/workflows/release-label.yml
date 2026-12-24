@@ -10,7 +10,7 @@ defaults:
 jobs:
   label:
     name: Release label
-    runs-on: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository && 'ubuntu-latest' || 'tech-bytes-playground-runner' }}
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/github-script@v7
         with:
